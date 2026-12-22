@@ -41,6 +41,7 @@ export const EVENTOS: EventoConFecha[] = [
     detalle: { es: 'Torneo abierto', en: 'Open tournament' },
     inicio: '2027-01-09',
     fin: '2027-01-10',
+    lugar: 'Puerto Montt',
     club: 'puertomontt',
   },
   {
@@ -60,6 +61,7 @@ export const EVENTOS: EventoConFecha[] = [
     detalle: { es: 'Torneo', en: 'Tournament' },
     inicio: '2027-06-26',
     fin: '2027-06-27',
+    lugar: 'Santiago',
     club: 'aehch',
   },
   {
@@ -75,6 +77,7 @@ export const EVENTOS: EventoConFecha[] = [
     detalle: { es: 'Torneo', en: 'Tournament' },
     inicio: '2027-11-06',
     fin: '2027-11-07',
+    lugar: 'Valdivia',
     club: 'valdivia',
   },
 ].sort((a, b) => a.inicio.localeCompare(b.inicio))
