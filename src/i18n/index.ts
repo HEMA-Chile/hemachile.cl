@@ -41,8 +41,16 @@ const resources = {
         reconocimiento: 'Reconocimiento deportivo',
         hema: '¿Qué es HEMA?',
         hemaChile: '¿Qué es HEMA Chile?',
+        calendario: 'Calendario',
         camo: 'CAMO',
         ifhema: 'IFHEMA',
+      },
+      calendario: {
+        titulo: 'Calendario {{anio}}',
+        intro: 'Torneos y encuentros de HEMA Chile y sus clubes miembros.',
+        organiza: 'Organiza',
+        porDefinir: 'Fecha por definir',
+        nota: 'Las fechas pueden cambiar. Confirma los detalles y la inscripción con el club organizador.',
       },
       camo: {
         titulo: 'CAMO – Congreso de Artes Marciales Occidentales',
@@ -252,8 +260,16 @@ const resources = {
         reconocimiento: 'Sport recognition',
         hema: 'What is HEMA?',
         hemaChile: 'About HEMA Chile',
+        calendario: 'Calendar',
         camo: 'CAMO',
         ifhema: 'IFHEMA',
+      },
+      calendario: {
+        titulo: '{{anio}} calendar',
+        intro: 'Tournaments and gatherings run by HEMA Chile and its member clubs.',
+        organiza: 'Organised by',
+        porDefinir: 'Date to be confirmed',
+        nota: 'Dates may change. Check details and registration with the organising club.',
       },
       camo: {
         titulo: 'CAMO – Western Martial Arts Congress',
