@@ -58,7 +58,7 @@ export const EVENTOS: EventoConFecha[] = [
   },
   {
     nombre: 'FechtsChile',
-    detalle: { es: 'Torneo', en: 'Tournament' },
+    detalle: { es: 'Torneo abierto', en: 'Open tournament' },
     inicio: '2027-06-26',
     fin: '2027-06-27',
     lugar: 'Santiago',
@@ -66,7 +66,7 @@ export const EVENTOS: EventoConFecha[] = [
   },
   {
     nombre: 'Dunas en Duelo',
-    detalle: { es: 'Torneo', en: 'Tournament' },
+    detalle: { es: 'Torneo abierto', en: 'Open tournament' },
     inicio: '2027-10-09',
     fin: '2027-10-10',
     lugar: 'Copiapó',
@@ -74,7 +74,7 @@ export const EVENTOS: EventoConFecha[] = [
   },
   {
     nombre: 'Blitz und Schatten',
-    detalle: { es: 'Torneo', en: 'Tournament' },
+    detalle: { es: 'Torneo abierto', en: 'Open tournament' },
     inicio: '2027-11-06',
     fin: '2027-11-07',
     lugar: 'Valdivia',
