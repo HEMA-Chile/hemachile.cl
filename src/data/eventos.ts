@@ -8,6 +8,8 @@
  *   informó. Con ellas el evento aparece en la lista principal.
  * - `estimado`: si aún no hay fecha, el período tentativo. El evento aparece
  *   en «Fecha por definir».
+ * - `enlaces` (opcional): inscripción, boletín, reglamento, etc. Los archivos de
+ *   Drive deben estar compartidos como «cualquier persona con el enlace».
  * - `club`: `id` del club organizador en ./clubes.ts. Sin club, organiza HEMA Chile.
  */
 interface Texto {
@@ -22,6 +24,8 @@ interface EventoBase {
   /** Horario, p. ej. «10:00–19:00». */
   horario?: string
   club?: string
+  /** Enlaces del evento: inscripción (destacado), bases, reglamento, etc. */
+  enlaces?: { texto: Texto; url: string; destacado?: boolean }[]
 }
 
 export interface EventoConFecha extends EventoBase {
@@ -43,6 +47,21 @@ export const EVENTOS: EventoConFecha[] = [
     fin: '2027-01-10',
     lugar: 'Puerto Montt',
     club: 'puertomontt',
+    enlaces: [
+      {
+        texto: { es: 'Inscripción hasta el 31 de diciembre', en: 'Registration until 31 December' },
+        url: 'https://docs.google.com/forms/d/e/1FAIpQLSekqUrmrdaL-UIsgd6SlgmmdztYRJLYNddeR9VUDdN3T1AjKw/viewform',
+        destacado: true,
+      },
+      {
+        texto: { es: 'Boletín informativo', en: 'Information bulletin' },
+        url: 'https://drive.google.com/file/d/19OW8I5dG0_07aeoqJBjVAKftVtoMnzZv/view',
+      },
+      {
+        texto: { es: 'Reglamento', en: 'Rules' },
+        url: 'https://drive.google.com/file/d/10Y2I5sxDVwJDGN2kLNPIgJkD8rWO15hM/view',
+      },
+    ],
   },
   {
     nombre: 'Summer Fechten',

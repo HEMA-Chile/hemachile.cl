@@ -58,6 +58,27 @@ function Datos({ evento, idioma }: { evento: EventoConFecha | EventoPorDefinir; 
           </span>
         </li>
       </ul>
+      {evento.enlaces && (
+        <ul className="mt-3 flex flex-wrap gap-2 text-sm">
+          {evento.enlaces.map((e) => (
+            <li key={e.url}>
+              <a
+                href={e.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={
+                  'inline-block rounded-xl border px-3 py-1.5 font-bold transition-colors ' +
+                  (e.destacado
+                    ? 'border-[#cc2b31] bg-[#cc2b31] text-white hover:bg-[#a82228]'
+                    : 'border-gray-300 hover:bg-black/5 dark:border-gray-700 dark:hover:bg-white/10')
+                }
+              >
+                {e.texto[idioma]}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }
