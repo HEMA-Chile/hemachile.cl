@@ -10,6 +10,7 @@ export const RUTAS = {
   reconocimiento: '/',
   hema: '/que-es-hema',
   hemaChile: '/hema-chile',
+  calendario: '/calendario',
   camo: '/camo',
   ifhema: '/ifhema',
   mapa: '/mapa',

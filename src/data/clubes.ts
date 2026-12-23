@@ -78,7 +78,7 @@ export const CLUBES: Club[] = [
   },
   {
     id: 'puertomontt',
-    nombre: 'Academia de Esgrima Histórica Puerto Montt',
+    nombre: 'Academia de Esgrima Histórica - Sede Puerto Montt',
     nombreCorto: 'AEHCh Puerto Montt',
     ciudad: 'Puerto Montt',
     direccion: 'Gimnasio UACh, Campus Pelluco, Los Pinos S/N',

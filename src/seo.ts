@@ -1,5 +1,6 @@
 import { ARMAS } from './data/armas'
 import { CLUBES, type Club } from './data/clubes'
+import { ANIO_CALENDARIO } from './data/eventos'
 import { RUTAS, clubDeRuta, rutaClub } from './router'
 
 /**
@@ -101,6 +102,17 @@ export function metaDeRuta(ruta: string, idioma: Idioma = 'es'): MetaPagina {
         ruta,
         indexable: true,
       }
+    case RUTAS.calendario:
+      return {
+        titulo: es
+          ? `Calendario ${ANIO_CALENDARIO} de torneos y eventos HEMA en Chile`
+          : `${ANIO_CALENDARIO} calendar of HEMA events in Chile`,
+        descripcion: es
+          ? `Fechas ${ANIO_CALENDARIO} de los torneos y encuentros de esgrima histórica (HEMA) que organizan HEMA Chile y sus clubes miembros.`
+          : `${ANIO_CALENDARIO} dates of the historical fencing (HEMA) tournaments and gatherings run by HEMA Chile and its member clubs.`,
+        ruta,
+        indexable: true,
+      }
     case RUTAS.camo:
       return {
         titulo: es
@@ -155,6 +167,7 @@ export const RUTAS_INDEXABLES: string[] = [
   RUTAS.reconocimiento,
   RUTAS.hema,
   RUTAS.hemaChile,
+  RUTAS.calendario,
   RUTAS.camo,
   RUTAS.ifhema,
   RUTAS.mapa,

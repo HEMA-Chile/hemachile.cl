@@ -6,6 +6,7 @@ import { ListaClubes } from './components/ListaClubes'
 import { FichaClub } from './components/FichaClub'
 import { Reconocimiento } from './components/Reconocimiento'
 import { HemaChile } from './components/HemaChile'
+import { Calendario } from './components/Calendario'
 import { Camo } from './components/Camo'
 import { Ifhema } from './components/Ifhema'
 import { QueEsHema } from './components/QueEsHema'
@@ -68,6 +69,8 @@ export default function App() {
         <QueEsHema />
       ) : ruta === RUTAS.hemaChile ? (
         <HemaChile />
+      ) : ruta === RUTAS.calendario ? (
+        <Calendario />
       ) : ruta === RUTAS.camo ? (
         <Camo />
       ) : ruta === RUTAS.ifhema ? (
